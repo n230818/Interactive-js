@@ -3,8 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>dabbulu maaku food meeku</title>
+  <title>BUNK & BITES</title>
   <link rel="stylesheet" href="style.css"> <!-- connects CSS -->
+
 </head>
 <body>
   <nav>
@@ -15,13 +16,26 @@
       <a href="#menu">Menu (<span id="cartCount">0</span>)</a>
     </div>
   </nav>
-
+  
   <header id="home">
-    <h1>dabbulu maaku food meeku </h1>
-    <p>Welcome! Hot food between classes, at student prices.</p>
-    <p>Pick your dishes, check your bill and place your order.</p>
-    <a class="btn" href="#menu">Explore Menu</a>
+
+    <!-- Particles background -->
+    <div id="particles-js"></div>
+
+    <div class="hero-content">
+        <h1>BUNK & BITES</h1>
+
+        <!-- Typewriter animation -->
+        <h2 id="typed-text"></h2>
+
+        <p>Welcome! Hot food between classes, at student prices.</p>
+        <p>Pick your dishes, check your bill and place your order.</p>
+
+        <a class="btn" href="#menu">Explore Menu</a>
+    </div>
+
   </header>
+  
 
   <section id="scope">
     <h2>Variables and scope</h2>
@@ -94,6 +108,16 @@
   </section>
 
   <div id="toast" role="status"></div>
-  <script src="script.js"></script> <!-- connects JavaScript -->
+  <!-- Library 1: Typewriter.js -->
+<script src="https://unpkg.com/typewriter-effect@latest/dist/core.js"></script>
+
+<!-- Library 2: Particles.js -->
+<script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+
+<!-- Library 3: Vanilla Tilt.js -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.0/vanilla-tilt.min.js"></script>
+
+<!-- Your existing JavaScript -->
+<script src="script.js"></script><!-- connects JavaScript -->
 </body>
 </html>

@@ -1,5 +1,5 @@
 // ===== Constants and data =====
-const CANTEEN_NAME = "RGUKT Campus Canteen"; // global scope
+const CANTEEN_NAME = "BUNK & BITES"; // global scope
 const GST_RATE = 0.05;
 const DISCOUNT_RATE = 0.10;
 
@@ -274,3 +274,102 @@ function notify(message) {
   showCart();
   console.log(CANTEEN_NAME + " started");
 })();
+
+// ===== Typewriter.js =====
+
+const typewriter = new Typewriter("#typed-text", {
+    loop: true,
+    delay: 70,
+    deleteSpeed: 40
+});
+
+typewriter
+    .typeString("Order Your Favourite Food!")
+    .pauseFor(1500)
+    .deleteAll()
+    .typeString("Fresh Food, Happy Campus!")
+    .pauseFor(1500)
+    .deleteAll()
+    .typeString("Welcome to RGUKT Canteen!")
+    .pauseFor(1500)
+    .deleteAll()
+    .start();
+
+
+    // ===== Particles.js =====
+
+particlesJS("particles-js", {
+
+    particles: {
+        number: {
+            value: 100
+        },
+
+        color: {
+            value: "#fbfcf6"
+        },
+
+        shape: {
+            type: "circle"
+        },
+
+        opacity: {
+            value: 1
+        },
+
+        size: {
+            value: 3
+        },
+
+        line_linked: {
+            enable: true,
+            distance: 150,
+            color: "#f8f8f7",
+            opacity: 0.4,
+            width: 1
+        },
+
+        move: {
+            enable: true,
+            speed: 2
+        }
+    },
+
+    interactivity: {
+        detect_on: "canvas",
+
+        events: {
+            onhover: {
+                enable: true,
+                mode: "grab"
+            },
+
+            onclick: {
+                enable: true,
+                mode: "push"
+            }
+        },
+
+        modes: {
+            grab: {
+                distance: 140
+            },
+
+            push: {
+                particles_nb: 4
+            }
+        }
+    },
+
+    retina_detect: true
+
+});
+
+// ===== Vanilla Tilt.js =====
+
+VanillaTilt.init(document.querySelectorAll(".card"), {
+    max: 15,
+    speed: 400,
+    glare: true,
+    "max-glare": 0.3
+});

@@ -20,7 +20,7 @@ nav {
   top: 0;
   z-index: 1;
   padding: 15px;
-  background-color: #9c226d;
+  background-color: #f19a9a;
   color: white;
 }
 nav a {
@@ -30,13 +30,13 @@ nav a {
   text-decoration: none;
 }
 nav a:hover {
-  color: #e3a81c;
+  color: #f14343;
 }
 
 /* ----- Home and other sections ----- */
 header {
   padding: 60px 20px;
-  background-color: #9c226d;
+  background-color: #e45791;
   color: white;
   text-align: center;
 }
@@ -65,7 +65,7 @@ button:hover, .btn:hover {
   background-color: #a8740a;
 }
 header .btn {
-  background-color: #e3a81c;
+  background-color: #f0ca23;
   color: black;
 }
 input, select {
@@ -159,4 +159,118 @@ pre {
   .card {
     width: 100%;
   }
+}
+
+/* ===== Typewriter and Particles background ===== */
+
+header {
+    position: relative;
+    overflow: hidden;
+    min-height: 350px;
+}
+
+#particles-js {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+}
+
+#typed-text {
+    color: #f7acb9;
+    min-height: 35px;
+}
+
+/* ===== Vanilla Tilt effect ===== */
+
+.card {
+    transform-style: preserve-3d;
+    transition: transform 0.3s;
+}
+
+.card img {
+    transform: translateZ(20px);
+}
+
+.card h3,
+.card p,
+.card button {
+    transform: translateZ(30px);
+}
+
+
+/* ===== Button Animations ===== */
+
+button, .btn {
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2);
+}
+
+/* Hover animation */
+button:hover, .btn:hover {
+    transform: translateY(-4px) scale(1.04);
+    background-color: #e3a81c;
+    color: #000;
+    box-shadow: 0 6px 15px rgba(227, 168, 28, 0.4);
+}
+
+/* Click animation */
+button:active, .btn:active {
+    transform: scale(0.92);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* Keyboard focus animation */
+button:focus-visible, .btn:focus-visible {
+    outline: 3px solid #e3a81c;
+    outline-offset: 4px;
+}
+
+/* Ripple animation */
+button::after, .btn::after {
+    content: "";
+    position: absolute;
+    width: 10px;
+    height: 10px;
+    background: rgba(255, 255, 255, 0.5);
+    border-radius: 50%;
+    transform: scale(0);
+    opacity: 0;
+    pointer-events: none;
+}
+
+button:active::after, .btn:active::after {
+    animation: ripple 0.5s ease-out;
+}
+
+@keyframes ripple {
+    0% {
+        transform: scale(1);
+        opacity: 0.7;
+    }
+
+    100% {
+        transform: scale(15);
+        opacity: 0;
+    }
+}
+
+/* Reduced motion accessibility */
+@media (prefers-reduced-motion: reduce) {
+    button, .btn {
+        transition: none;
+    }
+
+    button:active::after, .btn:active::after {
+        animation: none;
+    }
 }
